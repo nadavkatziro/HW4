@@ -19,15 +19,15 @@ public class StarfleetController {
 	public StarfleetController(Fleet fleet, StarfleetView view) {
 		this.fleet = fleet;
 		this.view = view;
-
-		// TODO (Question 13): add a listener to the fleet, and show the fleet in the view
+		fleet.addListener(() -> refresh());
+		refresh();
 
 		// TODO (Question 14): set the three callbacks of the view
 	}
 
 	// Shows the current state of the fleet in the view: the ships, and the status line
 	public void refresh() {
-		// TODO (Question 13): implement
+		view.showShips(fleet.getShips());
 	}
 
 	// The user filled the "Commission Ship" form
