@@ -1,7 +1,5 @@
 package il.ac.tau.cs.software1.riddles.second;
 
-import il.ac.tau.cs.software1.riddles.third.A3;
-
 public class B2 extends A2{
 	private int i2;
     
