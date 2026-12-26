@@ -25,4 +25,13 @@ public class Bomber extends myAbstractBattleship {
 		return 5000 + getWeaponsCost() * (10 - NumberOfTechnicians) / 10;
 	}
 
+	public int getNumberOfTechnicians() {
+		return this.NumberOfTechnicians;
+	}
+
+	@Override
+	public String toString() {
+    return super.toString() + "\n" +
+           "\tNumberOfTechnicians=" + this.NumberOfTechnicians;
+	}
 }

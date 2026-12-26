@@ -41,4 +41,32 @@ public abstract class myAbstractSpaceShip implements Spaceship{
         return this.crew;
     }
 
+    @Override
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj == null || !(obj instanceof myAbstractSpaceShip)) {
+            return false;
+        }
+        myAbstractSpaceShip other = (myAbstractSpaceShip) obj;
+        return java.util.Objects.equals(this.name, other.name);
+    }
+
+    @Override
+    public int hashCode() {
+        return java.util.Objects.hash(this.name);
+    }
+
+    @Override
+    public String toString() {
+    return getClass().getSimpleName() + "\n" +
+           "\tName=" + getName() + "\n" +
+           "\tCommissionYear=" + getCommissionYear() + "\n" +
+           "\tMaximalSpeed=" + getMaximalSpeed() + "\n" +
+           "\tFirePower=" + getFirePower() + "\n" +
+           "\tCrewMembers=" + getCrewMembers().size() + "\n" +
+           "\tAnnualMaintenanceCost=" + getAnnualMaintenanceCost();
+    }
+
 }
